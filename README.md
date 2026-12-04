@@ -106,6 +106,8 @@ DAgger rounds 1 to 10 ranged from 98.9% to 100% success and 18.3 to 19.4 steps o
 
 Tested on Google Colab with Python 3.13. MuJoCo is pinned because newer releases raised an assertion error in Gymnasium-Robotics when creating the Fetch environment.
 
+The expert dataset is not included in the repository, as the notebook regenerates it in about 2.5 minutes.
+
 ## 9. Limitations
 
 Simulation only, and the expert uses ground-truth positions from the observation.
