@@ -47,7 +47,6 @@ No Minari dataset exists for the Fetch environment, so I generated demonstration
 The expert has no memory: its phase follows from the current observation, so every state has exactly one expert action. This matters for cloning, because a memoryless network cannot represent history-dependent behavior. The expert is also fast, which matters because steps are a metric and the cloned policy copies its speed.
 
 Data collection keeps only successful episodes and stops each at the first success: 3,000 episodes, 53,046 `(state, action)` pairs.
-! The notebook regenerates it in about 2.5 minutes
 
 ### 4.2 Policy and training
 
